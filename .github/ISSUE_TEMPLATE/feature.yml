@@ -1,0 +1,16 @@
+name: 提交建议
+description: 描述你希望改善的流程
+title: "[建议] "
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景与当前阻碍
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 希望软件怎样工作
+    validations:
+      required: true

@@ -1,0 +1,23 @@
+name: 报告问题
+description: 报告可以复现的安装、界面或工作流问题
+title: "[问题] "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: 软件版本和 Windows 版本
+      placeholder: V1.12V / Windows 11 / 显示缩放 150%
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 如何复现
+      description: 请提供操作步骤、预期结果与实际故障。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 脱敏截图或日志
+      description: 请遮盖真实账户 ID、登录信息和本机路径。
