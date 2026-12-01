@@ -124,8 +124,7 @@ details[open] .toggle::after { content: "−"; }
 .community-grid h3 { font-size: 1.2rem; }
 .community-grid p { margin: .5rem 0 1rem; color: var(--muted); }
 .payment-codes { display: grid; grid-template-columns: repeat(2, minmax(0, 160px)); gap: clamp(12px, 4vw, 26px); }
-.payment-codes a { display: block; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
-.payment-codes a:hover { border-color: var(--green); }
+.payment-codes a { display: block; border-radius: 8px; }
 .payment-codes img { width: 100%; height: auto; aspect-ratio: 1; }
 .payment-codes figcaption { justify-content: center; color: var(--ink); font-size: .87rem; font-weight: 700; }
 .footer { border-top: 1px solid var(--line); }
