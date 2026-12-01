@@ -91,7 +91,7 @@ V1.12V 已完成本机安装和更新流程验证，正式签名安装器准备�
 
 - **主页结构参考**。[Cockpit Tools](https://github.com/jlcodes99/cockpit-tools)
 - **Windows 桌面运行与打包**。[Electron](https://github.com/electron/electron) · [Electron Packager](https://github.com/electron/packager) · [electron-builder](https://github.com/electron-userland/electron-builder) · [NSIS](https://nsis.sourceforge.io/)
-- **应用内更新**。[electron-updater](https://www.electron.build/auto-update.html)
+- **应用内更新**。[electron-updater](https://github.com/electron-userland/electron-builder/tree/master/packages/electron-updater)
 - **随包运行组件**。[Node.js](https://github.com/nodejs/node) · [yt-dlp](https://github.com/yt-dlp/yt-dlp)
 - **界面自动化验证**。[Playwright](https://github.com/microsoft/playwright)
 
