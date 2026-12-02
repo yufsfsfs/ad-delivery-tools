@@ -2,7 +2,7 @@
 
 ## V1.12V · 1.12.0
 
-Windows x64 首发候选，基于桌面构建 8.2.5。正式签名 Release 准备中。
+Windows x64 首发，基于桌面构建 8.2.5。应用内更新采用 Ed25519 签名清单和安装包哈希校验。[V1.12V Release](https://github.com/yufsfsfs/ad-delivery-tools/releases/tag/v1.12.0)
 
 ### 工作台
 
