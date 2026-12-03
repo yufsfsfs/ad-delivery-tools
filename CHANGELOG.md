@@ -1,5 +1,13 @@
 # 更新详情
 
+## V12.3 · 1.12.3
+
+- 千川和磁力金牛上传支持在工具设置中选择 Chrome 或 Microsoft Edge。
+- 自动识别程序路径，支持手动输入或选择文件。两款浏览器的手动路径分别保存。
+- 修复执行浏览器设置按钮悬停时的文字和边框模糊。
+
+[V12.3 Release](https://github.com/yufsfsfs/ad-delivery-tools/releases/tag/v1.12.3)
+
 ## V1.12V · 1.12.0
 
 Windows x64 首发，基于桌面构建 8.2.5。应用内更新采用 Ed25519 签名清单和安装包哈希校验。[V1.12V Release](https://github.com/yufsfsfs/ad-delivery-tools/releases/tag/v1.12.0)

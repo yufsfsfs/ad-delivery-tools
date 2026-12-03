@@ -6,7 +6,7 @@
 2. **分配账户并核对**。按素材来源指定目标平台和账户，分别设置千川、金牛的参数，在提交前集中确认。两平台混合任务在千川完整成功后派发金牛。
 3. **检查进度与结果**。在任务中心查看待处理项和进度，从运行历史回查对应账户、素材和入库结果。
 
-**Windows x64**　·　**简体中文**　·　**V1.12V 正式首发**
+**Windows x64**　·　**简体中文**　·　**V12.3 稳定版**
 
 [功能概览](#功能概览) · [安装指南](#安装指南-installation) · [安全与隐私](#安全性与隐私简明版) · [赞助作者](#赞助项目)
 
@@ -81,9 +81,9 @@
 
 ## 📦 安装指南 (Installation)
 
-**支持 Windows x64。** 使用巨量千川或磁力金牛的工作流需要 Chrome 和相应平台的登录权限。
+**支持 Windows x64。** 使用巨量千川或磁力金牛的工作流需要 Chrome 或 Microsoft Edge，以及相应平台的登录权限。
 
-[下载 V1.12V Windows x64 安装包](https://github.com/yufsfsfs/ad-delivery-tools/releases/download/v1.12.0/Ad-Delivery-Tools-1.12.0-x64-Setup.exe) · [发布说明与校验清单](https://github.com/yufsfsfs/ad-delivery-tools/releases/tag/v1.12.0)
+[下载 V12.3 Windows x64 安装包](https://github.com/yufsfsfs/ad-delivery-tools/releases/download/v1.12.3/Ad-Delivery-Tools-1.12.3-x64-Setup.exe) · [发布说明与校验清单](https://github.com/yufsfsfs/ad-delivery-tools/releases/tag/v1.12.3)
 
 1. 下载 Windows 安装程序，按发布说明核对 SHA-256。首次运行时，Windows 可能提示未知发布者。
 2. 运行安装器，阅读许可并选择安装目录。安装完毕后从 Windows 开始菜单打开 **Ad Delivery Tools**。
@@ -98,7 +98,7 @@
 ## 🛡 安全性与隐私（简明版）
 
 - **本机数据**。账户配置、任务记录和运行历史保存在本机。安装版使用独立数据目录，首次安装时账户、任务和历史为空。正常升级保留安装版用户的数据。
-- **平台会话**。平台工作流使用本机 Chrome 中已登录的会话。创建上传任务前，可以核对本次素材、目标账户与参数。
+- **平台会话**。平台工作流使用已选择的工具专用浏览器中的登录会话。创建上传任务前，可以核对本次素材、目标账户与参数。
 - **安装与更新校验**。正式 Windows 安装版通过 GitHub Releases 检查稳定版，先用内置 Ed25519 公钥验证版本清单，再核对下载文件的 SHA-256、SHA-512 和长度。
 - **反馈脱敏**。在公开 Issues 发截图或日志前，请遮盖账户 ID、登录信息、Cookie 和本机素材路径。[反馈指南](docs/FEEDBACK.md)
 
