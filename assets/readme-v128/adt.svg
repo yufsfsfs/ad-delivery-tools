@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">LJH · ADT</title>
+  <defs>
+    <linearGradient id="tile" x2=".85" y2="1">
+      <stop stop-color="#fff"/><stop offset=".55" stop-color="#f9fcff"/><stop offset="1" stop-color="#e0edff"/>
+    </linearGradient>
+    <linearGradient id="rim" x1=".06" y1=".26" x2=".95" y2=".8">
+      <stop stop-color="#37dbec"/><stop offset=".32" stop-color="#1cb9fa"/>
+      <stop offset=".7" stop-color="#2486fc"/><stop offset="1" stop-color="#195ad3"/>
+    </linearGradient>
+    <linearGradient id="edge" x1=".2" y1=".3" x2=".75" y2="1">
+      <stop stop-color="#6ddde8"/><stop offset=".6" stop-color="#1685e4"/><stop offset="1" stop-color="#113cb3"/>
+    </linearGradient>
+    <linearGradient id="face" x1=".2" x2=".6" y2="1">
+      <stop stop-color="#d7edff"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#f1fbff"/>
+    </linearGradient>
+    <linearGradient id="plate">
+      <stop stop-color="#087c9e"/><stop offset="1" stop-color="#1858c7"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="3" dy="5" stdDeviation="4" flood-color="#113775" flood-opacity=".36"/>
+    </filter>
+    <path id="hex" d="M57 12.5Q64 8.5 71 12.5L105 32Q112 36 112 44V82Q112 90 105 94L71 113.5Q64 117.5 57 113.5L23 94Q16 90 16 82V44Q16 36 23 32Z"/>
+  </defs>
+  <rect x="1" y="1" width="126" height="126" rx="30" fill="url(#tile)"/>
+  <use href="#hex" y="2" fill="url(#edge)" filter="url(#shadow)"/>
+  <use href="#hex" fill="url(#rim)"/>
+  <path fill="#fff" opacity=".18" d="M57 12.5Q64 8.5 71 12.5L105 32L95 38L64 20L33 38L23 32Z"/>
+  <path d="M60 21.5Q64 19 68 21.5L99 39Q103 41.5 103 46V80Q103 84.5 99 87L68 104.5Q64 107 60 104.5L29 87Q25 84.5 25 80V46Q25 41.5 29 39Z" fill="url(#face)" stroke="#fff" stroke-opacity=".65" stroke-width="1.4"/>
+  <g id="ADT" fill="#102842" fill-rule="evenodd">
+    <path d="M29 68L37.5 44H45L53.5 68H47L45.6 63.5H36.7L35.3 68ZM38.3 58.5H44L41.2 49.7Z"/>
+    <path d="M56 44H65C72.8 44 77 48.5 77 56S72.8 68 65 68H56ZM62 49.3V62.7H64.6Q70.8 62.7 70.8 56T64.6 49.3Z"/>
+    <path d="M78 44H98V49.5H91V68H85V49.5H78Z"/>
+  </g>
+  <rect x="37" y="73" width="54" height="18" rx="9" fill="url(#plate)"/>
+  <g id="LJH" fill="white">
+    <path d="M47 76H50V85.2H56V88H47Z"/>
+    <path d="M63 76H66V83.8C66 89.5 57 89.9 57 84H60Q60.1 85.5 61.5 85.5Q63 85.5 63 83.8Z"/>
+    <path d="M69 76H72V80.5H77V76H80V88H77V83.2H72V88H69Z"/>
+  </g>
+</svg>

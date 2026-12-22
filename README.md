@@ -1,151 +1,129 @@
-# 投流工具盒 · Ad Delivery Tools
+<p align="center">
+  <img src="assets/readme-v128/adt.svg" width="76" alt="ADT"><br>
+  <sub>Ad Delivery Tools</sub>
+</p>
 
-**面向巨量千川和磁力金牛的 Windows 批量素材上传工具。**
+<h1 align="center">投流工具盒</h1>
 
-1. **选素材**。从已登记的目录选片，或把临时视频拖入上传计划。
-2. **分配账户并核对**。按素材来源指定目标平台和账户，分别设置千川、金牛的参数，在提交前集中确认。两平台混合任务在千川完整成功后派发金牛。
-3. **检查进度与结果**。在任务中心查看待处理项和进度，从运行历史回查对应账户、素材和入库结果。
+<p align="center">
+  <strong>巨量千川、磁力金牛批量视频上传工具</strong><br>
+  多店运营，一次选片，按账户分发。<br>中断后核对入库结果，只补缺的几条。
+</p>
 
-**Windows x64**　·　**简体中文**　·　**V12.8 稳定版**
+<p align="center">
+  <a href="https://github.com/yufsfsfs/ad-delivery-tools/releases/download/v1.12.8/Ad-Delivery-Tools-1.12.8-x64-Setup.exe"><img src="assets/readme-v128/download.svg" width="272" alt="下载 Windows x64 安装包"></a><br>
+  <sub>V12.8 稳定版 · 简体中文 · <a href="https://github.com/yufsfsfs/ad-delivery-tools/releases/tag/v1.12.8">更新说明</a> · <a href="LICENSE.md">商用需授权</a></sub>
+</p>
 
-[功能概览](#功能概览) · [安装指南](#安装指南-installation) · [安全与隐私](#安全性与隐私简明版) · [赞助作者](#赞助项目)
+<p align="center">
+  <a href="#分配素材">分配</a> · <a href="#查看进度">进度</a> · <a href="#核对结果">核对</a> · <a href="#安装与更新">安装</a> · <a href="#维护与反馈">反馈</a>
+</p>
 
-[产品详情](https://yufsfsfs.github.io/ad-delivery-tools/) · [版本发布](https://github.com/yufsfsfs/ad-delivery-tools/releases) · [意见反馈](docs/FEEDBACK.md)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-v128/tasks-dark.png">
+  <img src="assets/readme-v128/tasks.png" alt="V12.8 任务中心。4 个演示任务中有 1 个待核对，右侧按千川和金牛分别统计。">
+</picture>
 
-## V12.8 新功能
+**任务中心**把两个平台的进度放在一起。先看「优先关注」，再点进具体任务，找出哪个账户需要处理。
 
-- 千川卡住时保存进度，仅重试确认尚未提交的批次；补传仅处理明确缺口。
-- 金牛账户按页面 ID 和投放账户 ID 区分；自动读取网页名称。
-- 上传自动收起主窗口，迷你悬浮窗展示批次视频格、进度、上传速度与用时。
-- 上传前核对素材整理方式；清理仅限确认属于本次任务的素材。
+<sub>主窗口为 Windows V12.8 实机截图，悬浮窗使用同版界面和模拟进度。所有账户、文件和任务均为演示数据。</sub>
 
-[完整发布说明](https://github.com/yufsfsfs/ad-delivery-tools/releases/tag/v1.12.8)
+## 分配素材
 
-## 功能概览
+假设你有两个文件夹。「今日上新」里的 12 条视频要发给两家店，「产品实拍」里的 9 条只发给第二家。
 
-实拍来自 V1.12V Windows 候选版，账户名称、ID、素材和任务记录均为演示数据。
+![分配示意图。山屿生活收到 12 条，晨光好物收到 12 加 9 共 21 条。](assets/readme-v128/plan.svg)
 
-### 1. 任务中心
+1. **素材与计划**　从「素材管理」选常用目录，或把不同目录里的视频拖进「新建上传」。只想发其中几条，就用「手选素材」。
+2. **目标账户**　先按素材源勾选账户，再切换到「按账户查看」。展开「晨光好物」，能看到两个来源和各自的文件名。
+3. **上传配置**　看清每批数量、文件整理方式，再点「核对任务」。本例选了 **21 个文件**，两个账户合计上传 **33 条次**。
 
-打开工作台即可查看两平台的任务状态，定位需要跟进的记录。
+同一平台、同一账户的素材会合并排队。同一个文件只排一次，不同目录里的同名文件会分别保留。千川和金牛分开执行，即使账户编号相同也不会合并。
 
-- **任务总览**。查看全部、进行中、待处理和已完成的任务数量。
-- **优先关注**。集中查看待核对或待处理的任务，并进入对应记录。
-- **平台与状态筛选**。按千川、金牛及任务状态筛选，打开详情查看进度与结果。
+<details>
+<summary><strong>查看实机界面 · 按账户展开两组视频</strong></summary>
 
-![任务中心 Windows 实拍](assets/task-center.png)
+![新建上传第二步。山屿生活对应一个素材源，晨光好物对应两个素材源。](assets/readme-v128/by-account.png)
 
-### 2. 素材管理
+</details>
 
-把经常使用的素材目录整理成可复用的本地工作区。
+<details>
+<summary><strong>常用文件夹多？在素材管理里登记视频库</strong></summary>
 
-- **目录登记**。为素材目录命名、标记颜色，便于识别不同团队或项目的素材。
-- **文件盘点**。扫描目录中的视频，刷新实际文件数。
-- **转入上传**。从素材卡进入新建上传，也可直接添加临时选中的视频。
+给目录起名、选颜色，刷新后查看视频数量。下次点「用于新建上传」，就能从这个目录开始选片。
 
-![素材管理 Windows 实拍](assets/material-library.png)
+![素材管理中三个已登记的演示目录，分别有 12、9、6 条视频。](assets/readme-v128/library.png)
 
-### 3. 新建上传
+</details>
 
-从素材选择到任务确认，可以在一个流程里完成。
+<details>
+<summary><strong>账户多？用标签筛选，用紧凑视图并排核对</strong></summary>
 
-- **按来源分配账户**。为不同素材目录或手选视频分别选择目标平台及账户。
-- **各平台独立配置**。千川和金牛各自设置上传参数，提交前统一预览素材、账户和配置。
-- **混合任务按序执行**。同时选择两平台时，千川完整成功并退出后才派发金牛。
+按平台、状态和模块标签筛选，也可以搜索名称或 ID。卡片、列表、表格和紧凑视图共用手动排序。拖到间隙插入，拖到另一账户的交换区域则互换位置。
 
-![新建上传 Windows 实拍](assets/upload-setup.png)
+![账户管理的紧凑视图。每行两个演示账户，可以标记在使用或自定义标签。](assets/readme-v128/accounts.png)
 
-### 4. 账户管理
+</details>
 
-当账户数量增多时，可以按平台和团队使用习惯查找、整理。
+> [!IMPORTANT]
+> **先确认原片会不会被移动。**「上传全部」和「手选素材」默认保留原片位置。「指定数量」默认移动到日期子文件夹。混合使用时请逐项核对「素材整理方式」和目标目录，提前备份重要文件。
 
-- **平台切换**。在千川、金牛之间切换，按账户名称或 ID 搜索。
-- **模块标签**。用标签标记账户用途或使用状态。
-- **视图切换**。在卡片、列表和表格之间切换，按需要浏览或核对。
+## 查看进度
 
-![账户管理 Windows 实拍](assets/account-management.png)
+开始上传后，主窗口默认最小化。悬浮窗上方显示当前账户和已确认总数，下方每格对应本批的一条视频。点箭头展开详情，点窗口图标返回主界面。
 
-### 5. 运行历史
+<p align="center">
+  <img src="assets/readme-v128/qianchuan.png" width="400" alt="千川 CT 主题悬浮窗。本批 10 条中 6 条就绪，蓝色显示传输进度。">
+  <img src="assets/readme-v128/jinniu.png" width="400" alt="金牛深色石墨悬浮窗。本批 50 条中已收到 7 条回执。">
+</p>
 
-上传完成或暂停后，可以从本机记录回查本次操作。
+- **巨量千川**每批最多 10 条。蓝色显示传输进度，青绿色表示视频已就绪。
+- **磁力金牛**每批最多 50 条。收到对应回执后格子才会点亮。平台只返回整批结果时，部分格子会保持空白直到核验完成。
 
-- **查找记录**。按状态、时间或关键字查找任务。
-- **逐项核对**。查看任务涉及的账户、素材和处理结果，进入对应记录继续核对。
+格子填满和平台确认入库是两个阶段。上行速度是整台电脑的采样值。混合任务先执行千川，千川全部成功后才开始金牛。
 
-![运行历史 Windows 实拍](assets/run-history.png)
+## 核对结果
 
-### 6. 录制执行
+**如果上传卡住，先回原任务查看结果。** 千川会先保存进度，遇到可恢复的页面异常时刷新视频库。只有能确认尚未提交的批次才会自动重试。
 
-选用已保存的流程，回放前查看步骤和依赖，并核对本次文件参数。
+![运行历史。左侧按任务和状态筛选，右侧逐条查看演示素材是否已入库。](assets/readme-v128/history.png)
 
-### 7. 关于
+在「运行历史」选中原任务，按平台和记录状态使用可用操作。
 
-在「工具设置 → 关于」查看版本、更新记录和完整许可，也可打开作者、仓库、赞助及反馈入口。
+| 你想做什么 | 应该选什么 |
+| --- | --- |
+| 看哪些视频已入库 | **核对进度**，按账户查看结果。状态不明时先核对，避免重复提交。 |
+| 继续中断的上传 | 千川用**补传缺失**处理已确认的缺口。金牛用**继续未提交**处理尚未提交的素材。 |
+| 只整理本机记录 | 可先打包导出，再用**删除记录**。原视频和平台素材都会保留。 |
+| 移除本次上传的平台素材 | 在支持清理的任务中点**清理本任务**，逐项核对账户和素材后再确认。归属不明的素材会保留。 |
 
-## 赞助商
+## 安装与更新
 
-欢迎个人和团队赞助作者，一起支持投流工具盒的开发和维护。希望在本节展示名称或项目链接的赞助方，可以先联系作者，确认后展示。[作者 GitHub](https://github.com/yufsfsfs) · [赞助方式](#赞助项目)
+1. 准备 **Windows x64**、Google Chrome 或 Microsoft Edge，以及有权操作的平台账户。
+2. [下载 V12.8 安装包](https://github.com/yufsfsfs/ad-delivery-tools/releases/download/v1.12.8/Ad-Delivery-Tools-1.12.8-x64-Setup.exe)，对照 [SHA-256 校验文件](https://github.com/yufsfsfs/ad-delivery-tools/releases/download/v1.12.8/SHA256SUMS.txt) 核对文件。安装器没有 Windows 发布者签名，系统可能提示未知发布者。
+3. 运行安装器，建议保留默认目录。安装完成后双击桌面的 **Ad Delivery Tools**，在「账户管理」中添加并验证账户，再用少量已授权视频熟悉流程。
 
-<a id="安装指南-installation" name="安装指南-installation"></a>
+**已有安装版**可在「工具设置 → 关于」检查更新。客户端先验证更新清单的签名，再核对安装包。正常升级会保留本机账户配置和历史。自定义安装路径升级时可能多出一层程序目录，升级后请从桌面快捷方式打开并核对版本。
 
-## 📦 安装指南 (Installation)
+## 安全与隐私
 
-**支持 Windows x64。** 使用巨量千川或磁力金牛的工作流需要 Chrome 或 Microsoft Edge，以及相应平台的登录权限。
+- 账户配置和运行历史保存在本机。上传使用工具所选浏览器中的平台登录会话。确认启动任务后，视频会实际提交给目标平台。
+- 仅处理有权使用的素材和账户。平台页面、审核或风控规则可能变化，最终入库结果以平台记录为准。
+- 本工具由作者独立维护，与巨量千川、磁力金牛无官方隶属或背书关系。公开仓库提供产品说明和安装包，业务源码未公开。
 
-[下载 V12.8 Windows x64 安装包](https://github.com/yufsfsfs/ad-delivery-tools/releases/download/v1.12.8/Ad-Delivery-Tools-1.12.8-x64-Setup.exe) · [发布说明与校验清单](https://github.com/yufsfsfs/ad-delivery-tools/releases/latest)
+## 维护与反馈
 
-1. 下载 Windows 安装程序，按发布说明核对 SHA-256。首次运行时，Windows 可能提示未知发布者。
-2. 运行安装器，阅读许可并选择安装目录。安装完毕后从 Windows 开始菜单打开 **Ad Delivery Tools**。
-3. 登记本地素材目录，添加有权操作的平台账户。准备任务后核对素材、账户和参数，再开始上传。
+[产品介绍](https://yufsfsfs.github.io/ad-delivery-tools/) · [全部版本](https://github.com/yufsfsfs/ad-delivery-tools/releases) · [报告问题](https://github.com/yufsfsfs/ad-delivery-tools/issues/new?template=bug.yml) · [提出建议](https://github.com/yufsfsfs/ad-delivery-tools/issues/new?template=feature.yml) · [赞助作者](docs/DONATE.md)
 
-### 版本更新
+反馈时请写明软件版本、平台、出错步骤和提示文字。公开截图或日志前，务必遮盖账户名、ID、登录信息、Cookie、素材名称和本机路径。[查看反馈指南](docs/FEEDBACK.md)
 
-正式安装版可在「工具设置 → 关于」检查更新。更新提示与适用版本以正式签署的版本清单为准。下载中断后，下次启动重试。安装完成后自动重开，并显示一次新版功能简介。[更新方式](docs/UPDATES.md) · [更新详情](CHANGELOG.md)
+**许可**　项目默认采用 [CC BY-NC-SA 4.0](LICENSE)。非商业使用须遵守署名和相同方式共享等条款。企业内部商业使用、对外服务或产品集成等需事先获得[作者的单独书面授权](LICENSE.md)。
 
-<a id="安全性与隐私简明版" name="安全性与隐私简明版"></a>
+<details>
+<summary>第三方组件与免责声明</summary>
 
-## 🛡 安全性与隐私（简明版）
+感谢 [Electron](https://github.com/electron/electron)、[Electron Packager](https://github.com/electron/packager)、[electron-builder](https://github.com/electron-userland/electron-builder)、[NSIS](https://nsis.sourceforge.io/)、[Node.js](https://nodejs.org/)、[Playwright](https://github.com/microsoft/playwright) 和 [yt-dlp](https://github.com/yt-dlp/yt-dlp/blob/2026.08.19/README.md#licensing)。第三方组件沿用各自许可，安装包内保留相关版权和来源说明。
 
-- **本机数据**。账户配置、任务记录和运行历史保存在本机。安装版使用独立数据目录，首次安装时账户、任务和历史为空。正常升级保留安装版用户的数据。
-- **平台会话**。平台工作流使用已选择的工具专用浏览器中的登录会话。创建上传任务前，可以核对本次素材、目标账户与参数。
-- **安装与更新校验**。正式 Windows 安装版通过 GitHub Releases 检查稳定版，先用内置 Ed25519 公钥验证版本清单，再核对下载文件的 SHA-256、SHA-512 和长度。
-- **反馈脱敏**。在公开 Issues 发截图或日志前，请遮盖账户 ID、登录信息、Cookie 和本机素材路径。[反馈指南](docs/FEEDBACK.md)
+本工具面向个人学习和研究，其他非商业用途按许可证执行。用户须遵守平台服务条款和适用法律法规，并对授权范围、提交内容及使用行为负责。任务可能中断、部分完成或引起账户限制。软件按现状和可用状态提供。在法律允许的范围内，作者不保证服务持续可用、兼容未来平台版本或达到特定结果，也不对使用或无法使用本项目产生的直接或间接损失承担责任。依法不得排除或限制的责任，依适用法律处理。
 
-<a id="赞助项目" name="赞助项目"></a>
-
-## ☕ 赞助项目
-
-如果工具帮你节省了整理素材、核对任务或回查结果的时间，欢迎自愿支持作者。赞助用于 Windows 构建、兼容性验证和后续维护。
-
-<p><img src="assets/donate/alipay.png" width="168" alt="支付宝赞助二维码"> <img src="assets/donate/wechat.png" width="168" alt="微信赞助二维码"></p>
-
-**支付宝（蓝框） · 微信（绿框）**　[查看大图](docs/DONATE.md)
-
-## 致谢
-
-- Windows 桌面应用构建在 Electron 上，安装向导和版本更新建立在这些打包与更新工具提供的能力之上。[Electron](https://github.com/electron/electron) · [Electron Packager](https://github.com/electron/packager) · [electron-builder](https://github.com/electron-userland/electron-builder) · [NSIS](https://nsis.sourceforge.io/) · [electron-updater](https://github.com/electron-userland/electron-builder/tree/master/packages/electron-updater)
-- 本地上传进程由 Node.js 运行，素材下载由独立的 yt-dlp 进程处理，界面回归由 Playwright 支撑。[Node.js](https://github.com/nodejs/node) · [yt-dlp](https://github.com/yt-dlp/yt-dlp) · [Playwright](https://github.com/microsoft/playwright)
-- 首页的内容顺序、功能要点和实拍编排，参考了 Cockpit Tools 对功能和社区信息的介绍方式。[Cockpit Tools](https://github.com/jlcodes99/cockpit-tools)
-
-感谢这些项目的作者与维护者。第三方组件沿用各自许可，包内保留相应的版权、许可及来源说明。[yt-dlp 许可与源代码](https://github.com/yt-dlp/yt-dlp/blob/2026.08.19/README.md#licensing)
-
-## 许可证
-
-本项目默认采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 许可协议（署名-非商业性使用-相同方式共享）。
-
-- 允许：个人学习、研究、非商业场景下的使用与修改（需保留署名并遵循同协议分享要求）。
-- 不允许：任何未获授权的商业使用（含企业内部商业目的、对外商业服务、付费产品集成、二次分发售卖等）。
-- 商业授权：如需商业使用，请联系作者获取单独书面商业授权与报价。
-
-[完整协议](LICENSE) · [署名与授权联系](LICENSE.md)
-
-## 免责声明
-
-投流工具盒是由作者独立维护的第三方工具。巨量千川和磁力金牛的名称用于说明适用的工作流，平台及其运营方未参与本项目的开发或提供官方背书。[作者 GitHub](https://github.com/yufsfsfs)
-
-- **授权与合规**。本项目面向个人学习和研究，其他非商业用途按许可证执行。商业使用须事先取得作者的单独书面授权。用户须确认拥有账户操作权限及素材的使用权，并遵守平台服务条款和适用法律法规。
-- **真实操作与数据**。启动任务后，工具会按确认的配置向目标账户提交素材。执行前请核对素材、账户、参数和文件处理方式，妥善备份重要文件。入库或任务结果以平台实际记录为准。
-- **平台规则与风险**。平台可能调整页面、服务规则或风控措施，导致任务失败、中断、部分完成或账户受限。用户负责其授权范围、提交内容和使用行为，并承担由此产生的相应后果。
-- **可用性与责任**。软件按现状和可用状态提供。在适用法律允许的范围内，作者不保证服务持续可用、与未来平台版本兼容或达到特定结果，也不对因使用或无法使用本项目产生的直接或间接损失承担责任。依法不得排除或限制的责任，依适用法律处理。
-
-
+</details>
