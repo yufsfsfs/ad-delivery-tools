@@ -52,11 +52,11 @@ function openShot(index) {
   zoom.src = "assets/" + file + ".png";
   zoom.alt = alt;
   document.querySelector("#original-shot").href = zoom.src;
-  document.querySelector("#shot-title").textContent = tabs[index].textContent + " · Windows 实拍";
+  document.querySelector("#shot-title").textContent = tabs[index].textContent + " · 历史 Windows 实拍";
   dialog.showModal();
 }
 
-document.querySelector(".hero-shot [data-open-shot]").addEventListener("click", () => openShot(0));
+
 for (const control of panel.querySelectorAll("[data-open-shot], [data-open-gallery]")) {
   control.addEventListener("click", () => openShot(active));
 }
@@ -64,3 +64,4 @@ document.querySelector("[data-close-shot]").addEventListener("click", () => dial
 dialog.addEventListener("click", event => {
   if (event.target === dialog) dialog.close();
 });
+

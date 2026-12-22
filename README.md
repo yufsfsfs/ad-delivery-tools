@@ -6,11 +6,20 @@
 2. **分配账户并核对**。按素材来源指定目标平台和账户，分别设置千川、金牛的参数，在提交前集中确认。两平台混合任务在千川完整成功后派发金牛。
 3. **检查进度与结果**。在任务中心查看待处理项和进度，从运行历史回查对应账户、素材和入库结果。
 
-**Windows x64**　·　**简体中文**　·　**V12.3 稳定版**
+**Windows x64**　·　**简体中文**　·　**V12.8 稳定版**
 
 [功能概览](#功能概览) · [安装指南](#安装指南-installation) · [安全与隐私](#安全性与隐私简明版) · [赞助作者](#赞助项目)
 
 [产品详情](https://yufsfsfs.github.io/ad-delivery-tools/) · [版本发布](https://github.com/yufsfsfs/ad-delivery-tools/releases) · [意见反馈](docs/FEEDBACK.md)
+
+## V12.8 新功能
+
+- 千川卡住时保存进度，仅重试确认尚未提交的批次；补传仅处理明确缺口。
+- 金牛账户按页面 ID 和投放账户 ID 区分；自动读取网页名称。
+- 上传自动收起主窗口，迷你悬浮窗展示批次视频格、进度、上传速度与用时。
+- 上传前核对素材整理方式；清理仅限确认属于本次任务的素材。
+
+[完整发布说明](https://github.com/yufsfsfs/ad-delivery-tools/releases/tag/v1.12.8)
 
 ## 功能概览
 
@@ -83,7 +92,7 @@
 
 **支持 Windows x64。** 使用巨量千川或磁力金牛的工作流需要 Chrome 或 Microsoft Edge，以及相应平台的登录权限。
 
-[下载 V12.3 Windows x64 安装包](https://github.com/yufsfsfs/ad-delivery-tools/releases/download/v1.12.3/Ad-Delivery-Tools-1.12.3-x64-Setup.exe) · [发布说明与校验清单](https://github.com/yufsfsfs/ad-delivery-tools/releases/tag/v1.12.3)
+[下载 V12.8 Windows x64 安装包](https://github.com/yufsfsfs/ad-delivery-tools/releases/download/v1.12.8/Ad-Delivery-Tools-1.12.8-x64-Setup.exe) · [发布说明与校验清单](https://github.com/yufsfsfs/ad-delivery-tools/releases/latest)
 
 1. 下载 Windows 安装程序，按发布说明核对 SHA-256。首次运行时，Windows 可能提示未知发布者。
 2. 运行安装器，阅读许可并选择安装目录。安装完毕后从 Windows 开始菜单打开 **Ad Delivery Tools**。
@@ -91,7 +100,7 @@
 
 ### 版本更新
 
-正式安装版可在「工具设置 → 关于」检查更新。提示模式下，落后一版可选择更新或跳过。落后两次或更多稳定发布时，客户端直接升级到最新版本。下载中断后，下次启动重试。安装完成后自动重开，并显示一次新版功能简介。[更新方式](docs/UPDATES.md) · [更新详情](CHANGELOG.md)
+正式安装版可在「工具设置 → 关于」检查更新。更新提示与适用版本以正式签署的版本清单为准。下载中断后，下次启动重试。安装完成后自动重开，并显示一次新版功能简介。[更新方式](docs/UPDATES.md) · [更新详情](CHANGELOG.md)
 
 <a id="安全性与隐私简明版" name="安全性与隐私简明版"></a>
 
@@ -138,3 +147,5 @@
 - **真实操作与数据**。启动任务后，工具会按确认的配置向目标账户提交素材。执行前请核对素材、账户、参数和文件处理方式，妥善备份重要文件。入库或任务结果以平台实际记录为准。
 - **平台规则与风险**。平台可能调整页面、服务规则或风控措施，导致任务失败、中断、部分完成或账户受限。用户负责其授权范围、提交内容和使用行为，并承担由此产生的相应后果。
 - **可用性与责任**。软件按现状和可用状态提供。在适用法律允许的范围内，作者不保证服务持续可用、与未来平台版本兼容或达到特定结果，也不对因使用或无法使用本项目产生的直接或间接损失承担责任。依法不得排除或限制的责任，依适用法律处理。
+
+

@@ -1,118 +1,20 @@
 <!doctype html>
 <html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="投流工具盒是一款集中管理巨量千川与磁力金牛素材上传、账户及运行记录的 Windows 桌面工具。">
-  <title>投流工具盒 · Ad Delivery Tools</title>
-  <link rel="icon" href="assets/brand.png">
-  <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
-</head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="投流工具盒 V12.8：统一管理巨量千川与磁力金牛素材上传、账户、任务与入库结果。"><title>投流工具盒 V12.8 | 素材上传，有序可查</title><link rel="icon" href="assets/brand.png"><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head>
 <body>
-  <a class="skip" href="#main">跳到主要内容</a>
-  <header class="mast">
-    <div class="wrap mast-inner">
-      <a class="brand" href="#main"><img src="assets/brand.png" width="36" height="36" alt=""><span>投流工具盒<small>AD DELIVERY TOOLS</small></span></a>
-      <nav aria-label="页面导航"><a href="#workspace">功能实拍</a><a href="#install">安装与使用</a><a href="#releases">版本更新</a><a href="#community">反馈与赞助</a><a href="https://github.com/yufsfsfs/ad-delivery-tools">GitHub ↗</a></nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="intro">
-        <p class="system"><span aria-hidden="true"></span> Windows 桌面工具</p>
-        <h1 id="hero-title">投流工具盒</h1>
-        <p class="english">Ad Delivery Tools</p>
-        <p class="lead">从素材入库到任务回查，在同一个窗口管理巨量千川与磁力金牛的上传工作。</p>
-        <div class="actions"><a class="button primary" href="#workspace">查看软件界面 <span aria-hidden="true">↘</span></a><a class="button quiet" href="#install">Windows 安装说明</a></div>
-        <p class="build-note">Windows x64 · V12.3 稳定版</p>
-      </div>
-      <figure class="hero-shot">
-        <button class="image-action" type="button" data-open-shot aria-label="放大任务中心实拍"><img src="assets/task-center.png" width="1440" height="960" alt="任务中心实拍，显示任务总览、优先关注和巨量千川与磁力金牛分布"></button>
-        <figcaption><span>任务中心</span><span>Windows 实拍 · 演示数据</span></figcaption>
-      </figure>
-    </section>
-
-    <section id="workspace" class="workspace" aria-labelledby="workspace-title">
-      <div class="wrap">
-        <div class="section-intro"><h2 id="workspace-title">从选素材到核对结果</h2><p>切换查看六个实拍页面。界面来自 Windows 桌面包，账户、ID、素材与记录均使用演示数据。</p></div>
-        <div class="tabs" role="tablist" aria-label="软件工作区">
-          <button type="button" role="tab" id="tab-tasks" aria-controls="shot-panel" aria-selected="true">任务中心</button>
-          <button type="button" role="tab" id="tab-material" aria-controls="shot-panel" aria-selected="false" tabindex="-1">素材管理</button>
-          <button type="button" role="tab" id="tab-upload" aria-controls="shot-panel" aria-selected="false" tabindex="-1">新建上传</button>
-          <button type="button" role="tab" id="tab-accounts" aria-controls="shot-panel" aria-selected="false" tabindex="-1">账户管理</button>
-          <button type="button" role="tab" id="tab-history" aria-controls="shot-panel" aria-selected="false" tabindex="-1">运行历史</button>
-          <button type="button" role="tab" id="tab-about" aria-controls="shot-panel" aria-selected="false" tabindex="-1">关于</button>
-        </div>
-        <div class="gallery" id="shot-panel" role="tabpanel" aria-labelledby="tab-tasks">
-          <figure class="gallery-shot">
-            <button class="image-action" type="button" data-open-shot aria-label="放大任务中心实拍"><img id="gallery-image" src="assets/task-center.png" alt="任务中心实拍，显示任务总览、优先关注和巨量千川与磁力金牛分布" width="1440" height="960" loading="lazy"></button>
-          </figure>
-          <div class="gallery-copy">
-            <h3 id="gallery-title">在一个地方查看任务状态</h3>
-            <p id="gallery-copy">查看任务数量、优先关注项和两平台分布，可按平台和状态筛选上传记录。</p>
-            <button class="plain-button" type="button" data-open-gallery>放大查看 <span aria-hidden="true">↗</span></button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="install" class="wrap install" aria-labelledby="install-title">
-      <div class="section-intro"><h2 id="install-title">Windows 安装与使用</h2><p>平台工作流需要 Chrome 或 Microsoft Edge，以及相应平台登录。</p></div>
-      <ol class="steps">
-        <li><h3>安装应用</h3><p>从正式 GitHub Release 下载 Windows 安装包，安装后从开始菜单打开。</p></li>
-        <li><h3>配置工作区</h3><p>登记本地素材目录，添加所用平台的投放账户。</p></li>
-        <li><h3>核对后执行</h3><p>选择素材和各平台账户，核对上传配置，再开始任务并查看记录。</p></li>
-      </ol>
-      <div class="download-state"><strong>V12.3 Windows x64</strong><p>安装前可在发布页核对 SHA-256。</p><a href="https://github.com/yufsfsfs/ad-delivery-tools/releases/tag/v1.12.3">下载与校验 <span aria-hidden="true">↗</span></a></div>
-    </section>
-
-    <section id="releases" class="release" aria-labelledby="release-title">
-      <div class="wrap release-inner">
-        <div class="section-intro"><h2 id="release-title">版本更新</h2><p>在「工具设置 → 关于」查看版本、更新记录或手动检查稳定版。</p></div>
-        <details>
-          <summary><span><strong>V12.3</strong><small>Chrome 与 Edge 执行浏览器</small></span><span class="toggle" aria-hidden="true"></span></summary>
-          <div class="details-body"><p>在「工具设置 → 常规设置 → 执行浏览器」选择 Chrome 或 Edge，自动识别程序位置，或分别保存手动路径。</p></div>
-        </details>
-        <details>
-          <summary><span><strong>V1.12V</strong><small>Windows x64 首发</small></span><span class="toggle" aria-hidden="true"></span></summary>
-          <div class="details-body">
-            <h3>桌面端展示范围</h3>
-            <p>任务中心、本地素材管理、千川与金牛账户、新建上传和运行历史。工作台还提供录制执行、主题切换和窗口关闭时最小化到系统托盘。</p>
-            <h3>应用内更新</h3>
-            <p>提示模式下，落后一版可选更新或跳过。落后至少两次稳定发布时，软件直接更新到最新版本，更新窗口没有取消或跳过按钮。下载中断后，下次启动重试。安装结束自动重开，并显示一次新版功能简介。</p>
-          </div>
-        </details>
-        <p class="source-note"><a href="https://github.com/yufsfsfs/ad-delivery-tools/blob/main/CHANGELOG.md">更新详情</a> · <a href="https://github.com/yufsfsfs/ad-delivery-tools/blob/main/docs/UPDATES.md">更新方式</a></p>
-      </div>
-    </section>
-
-    <section id="community" class="wrap community" aria-labelledby="community-title">
-      <div class="section-intro"><h2 id="community-title">反馈与赞助</h2><p>投流工具盒由 <a href="https://github.com/yufsfsfs">yufsfsfs</a> 维护。</p></div>
-      <div class="community-grid">
-        <div class="feedback-panel">
-          <h3>意见反馈</h3>
-          <p>可以搜索已有问题，也可以提交安装、更新和日常工作流中的问题或建议。</p>
-          <a class="button primary" href="https://github.com/yufsfsfs/ad-delivery-tools/issues">打开 GitHub Issues <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="donate-panel">
-          <h3>赞助支持</h3>
-          <p>赞助完全自愿，用于 Windows 构建、兼容性验证和后续维护。</p>
-          <div class="payment-codes">
-            <figure><a href="assets/donate/alipay.png" target="_blank" rel="noopener"><img src="assets/donate/alipay.png" width="472" height="472" loading="lazy" alt="支付宝赞助二维码"></a><figcaption>支付宝</figcaption></figure>
-            <figure><a href="assets/donate/wechat.png" target="_blank" rel="noopener"><img src="assets/donate/wechat.png" width="520" height="520" loading="lazy" alt="微信赞助二维码"></a><figcaption>微信</figcaption></figure>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="wrap footer"><span>投流工具盒 · Ad Delivery Tools</span><a href="https://github.com/yufsfsfs/ad-delivery-tools/blob/main/LICENSE.md">CC BY-NC-SA 4.0</a><a href="#main">回到顶部 ↑</a></footer>
-
-  <dialog class="lightbox" aria-labelledby="shot-title">
-    <div class="lightbox-top"><h2 id="shot-title">软件实拍</h2><div class="lightbox-actions"><a id="original-shot" target="_blank" rel="noopener">打开原图</a><button type="button" data-close-shot aria-label="关闭截图">关闭</button></div></div>
-    <div class="lightbox-image"><img id="zoom-image" alt="" width="1440" height="960"></div>
-  </dialog>
-</body>
-</html>
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="nav"><div class="shell nav-inner"><a class="brand" href="#main"><img src="assets/brand.png" alt="" width="40" height="40"><span>投流工具盒<small>AD DELIVERY TOOLS</small></span></a><nav aria-label="导航"><a href="#workflow">产品功能</a><a href="#workspace">界面预览</a><a href="#release">V12.8</a><a href="#install">安装指南</a></nav><a class="btn outline" href="https://github.com/yufsfsfs/ad-delivery-tools">GitHub ↗</a></div></header>
+<main id="main">
+<section class="hero shell"><div class="hero-content"><span class="pill"><i></i> V12.8 · 最新稳定版 <span>Windows x64</span></span><h1>素材上传，<br><em>有序可查。</em></h1><p>巨量千川、磁力金牛，一个 Windows 工作台。把素材、账户、执行进度与入库结果串起来，少一点重复核对，多一点掌控。</p><div class="buttons"><a class="btn primary" href="https://github.com/yufsfsfs/ad-delivery-tools/releases/download/v1.12.8/Ad-Delivery-Tools-1.12.8-x64-Setup.exe">下载 V12.8 <span>↓</span></a><a class="btn outline" href="#workflow">了解工作流 ↘</a></div><small class="quiet-text">简体中文 · 148 MB · <a href="https://github.com/yufsfsfs/ad-delivery-tools/releases/latest">正式发布与校验</a></small></div>
+<div class="hero-visual"><div class="app-window"><div class="window-bar"><span class="dots"><i></i><i></i><i></i></span><strong>Ad Delivery Tools</strong><span>V12.8</span></div><div class="app-layout"><aside><b>ADT</b><span>工作台</span><span>素材管理</span><span>账户管理</span><span>新建上传</span><span class="active">任务中心</span><span>运行历史</span></aside><div class="app-content"><div class="app-heading"><div><small>WORKSPACE / 任务中心</small><h3>上传任务概览</h3></div><span class="tag green">执行中</span></div><div class="stats"><div><small>本次素材</small><b>40</b></div><div><small>已完成</small><b>20</b></div><div><small>待处理</small><b>20</b></div></div><div class="app-card"><div><b>巨量千川</b><small>演示账户 A</small></div><div class="bar"><i style="width:70%"></i></div><strong>14/20</strong></div><div class="app-card"><div><b>磁力金牛</b><small>演示账户 B</small></div><div class="bar"><i style="width:30%"></i></div><strong>6/20</strong></div><div class="app-note">核对素材数量、目标账户及入库结果</div></div></div></div>
+<div class="mini-window"><div class="mini-top"><b>上传进度</b><span class="tag green">执行中</span></div><div class="mini-grid" aria-label="本批视频进度示意"><i></i><i></i><i></i><i></i><i></i><i class="running"></i><i></i><i></i><i></i><i></i></div><div class="mini-bottom"><span>当前批次</span><b>5 / 10</b><span>展开详情 ↘</span></div></div><p class="caption">V12.8 功能示意 · 演示信息 · 非实际任务</p></div></section>
+<section class="platform-band"><div class="shell"><span>双平台工作流</span><strong>巨量千川</strong><strong>磁力金牛</strong><span>独立参数 · 集中核对 · 按序执行</span></div></section>
+<section class="shell section" id="workflow"><div class="eyebrow">WORKFLOW / 三步工作流</div><h2>从选片到入库，<br>每一步都能核对。</h2><p class="section-lead">把日常操作拆成清晰的阶段：准备素材、定义目标、查看结果。</p><div class="cards"><article><div class="num">01</div><h3>素材管理</h3><p>登记常用文件夹，名称与识别色区分来源；扫描视频数量或直接添加临时素材，带入上传计划。</p><span class="card-tag">目录 · 素材 · 选片</span></article><article><div class="num">02</div><h3>账户与配置</h3><p>按素材来源选择两平台目标账户，分别设置上传参数。确认页集中核对素材数量、账户与文件整理方式。</p><span class="card-tag">账户 · 参数 · 确认</span></article><article><div class="num">03</div><h3>执行与回查</h3><p>关注批次与任务进度，打开运行历史核对回执；中断后先确认缺口，再从原任务补传。</p><span class="card-tag">任务 · 回执 · 恢复</span></article></div></section>
+<section class="section dark" id="release"><div class="shell"><div class="eyebrow">WHAT'S NEW / V12.8</div><h2>更从容地处理上传中断。</h2><p class="section-lead">新版本重点放在进度可见、任务恢复与账户核对；不把状态不明的素材当作失败重复处理。</p><div class="feature-grid"><article class="feature big"><span class="num">01 / 恢复</span><h3>只补确定缺失的素材</h3><p>千川上传卡住时保存进度，刷新出错账户视频库。仅对确认未提交的批次重试；已完成账户保留进度。结果不明时进入历史核对。</p><div class="trace"><span>已入库 <b>20</b></span><span>明确缺失 <b>10</b></span><span>结果待核对 <b>—</b></span></div></article><article class="feature"><span class="num">02 / 进度</span><h3>轻量悬浮窗</h3><p>开始上传时主窗可自动收起。小格展示本批视频状态，展开查看详情；回到主界面可继续操作。</p></article><article class="feature"><span class="num">03 / 账户</span><h3>金牛账户识别更清楚</h3><p>依据页面 ID 与投放账户 ID 区分账户，验证时读取网页名称。</p></article><article class="feature"><span class="num">04 / 整理</span><h3>确认素材去向</h3><p>指定数量默认移入日期子文件夹；全部上传默认保留原位置。执行前核对各项设置。</p></article><article class="feature"><span class="num">05 / 清理</span><h3>按任务核对清理范围</h3><p>需要清理时，仅列出能确认属于本次任务的素材，确认清单后再执行，避免把无关素材混入。</p></article><article class="feature"><span class="num">06 / 体验</span><h3>三套主题与新桌面入口</h3><p>CT、深色石墨、青白主题可选；安装创建 ADT/LJH 标志快捷方式，升级后仍从原入口启动。</p></article></div><a class="btn outline light" href="https://github.com/yufsfsfs/ad-delivery-tools/releases/tag/v1.12.8">查看完整 V12.8 发布说明 ↗</a></div></section>
+<section class="shell section" id="workspace"><div class="eyebrow">INTERFACE / 工作区</div><h2>熟悉每个工作区。</h2><p class="section-lead">以下为历史 Windows 实拍（V1.12V 演示数据），用于理解基本操作位置；现行 V12.8 具体功能见上文，实际界面及文案可能不同。</p><div class="tabs" role="tablist" aria-label="工作区"><button id="tab-tasks" role="tab" aria-selected="true" aria-controls="shot-panel">任务中心</button><button id="tab-material" role="tab" tabindex="-1" aria-selected="false" aria-controls="shot-panel">素材管理</button><button id="tab-upload" role="tab" tabindex="-1" aria-selected="false" aria-controls="shot-panel">新建上传</button><button id="tab-accounts" role="tab" tabindex="-1" aria-selected="false" aria-controls="shot-panel">账户管理</button><button id="tab-history" role="tab" tabindex="-1" aria-selected="false" aria-controls="shot-panel">运行历史</button><button id="tab-about" role="tab" tabindex="-1" aria-selected="false" aria-controls="shot-panel">关于</button></div><div class="gallery" id="shot-panel" role="tabpanel" aria-labelledby="tab-tasks"><figure><button class="image-action" type="button" data-open-shot aria-label="放大任务中心历史实拍"><img id="gallery-image" src="assets/task-center.png" alt="任务中心历史实拍" width="1440" height="960" loading="lazy"></button></figure><div><span class="eyebrow">历史实拍 · 演示数据</span><h3 id="gallery-title">在一个地方查看任务状态</h3><p id="gallery-copy">查看任务数量、优先关注项和两平台分布，可按平台和状态筛选上传记录。</p><button class="plain-button" type="button" data-open-gallery>放大查看 ↗</button></div></div></section>
+<section class="section install" id="install"><div class="shell install-grid"><div><div class="eyebrow">GET STARTED / 开始使用</div><h2>安装，即可开始。</h2><ol><li><b>下载安装包</b>从正式 GitHub 发布下载，核对 SHA-256 后运行 Windows 安装器。Windows 可能提示未知发布者。</li><li><b>配置工作区</b>需要 Chrome 或 Microsoft Edge，以及有权操作的平台登录。配置本地素材目录与账户。</li><li><b>核对后提交</b>确认素材、账户和文件处理方式，再启动任务；检查运行历史确保结果符合预期。</li></ol></div><div class="download"><span class="pill"><i></i> 稳定版</span><h3>V12.8</h3><p>Windows x64 · 148 MB</p><a class="btn primary" href="https://github.com/yufsfsfs/ad-delivery-tools/releases/download/v1.12.8/Ad-Delivery-Tools-1.12.8-x64-Setup.exe">下载 Windows 安装包 ↓</a><a href="https://github.com/yufsfsfs/ad-delivery-tools/releases/latest">全部附件与校验清单 ↗</a><small>已安装？在「工具设置 → 关于」检查更新。更新前建议备份重要文件。</small></div></div></section>
+<section class="shell section safety"><div><div class="eyebrow">TRUST / 使用前须知</div><h2>你始终掌控<br>账户与素材。</h2></div><div><details open><summary>本机数据与平台登录</summary><p>账户配置、任务记录与运行历史保存在本机。使用工具专用浏览器中的平台登录会话。仅操作拥有权限的账户及素材。</p></details><details><summary>更新验证</summary><p>安装版使用 GitHub 稳定发布，先校验 Ed25519 签署的更新清单，再核对下载文件摘要与长度。安装包未提供 Windows Authenticode 签名。</p></details><details><summary>风险与许可</summary><p>独立第三方工具，并非平台官方产品。任务结果以平台实际记录为准，遵守平台服务条款；商业使用须取得作者单独书面授权。</p></details></div></section>
+<section class="shell community" id="community"><div><h2>反馈与赞助</h2><p>欢迎提交问题与建议。赞助完全自愿，支持构建、兼容验证与维护。</p><a class="btn outline" href="https://github.com/yufsfsfs/ad-delivery-tools/issues">GitHub Issues ↗</a> <a href="https://github.com/yufsfsfs/ad-delivery-tools/blob/main/docs/DONATE.md">赞助说明 ↗</a></div><div class="payment-codes"><figure><a href="assets/donate/alipay.png"><img src="assets/donate/alipay.png" width="472" height="472" loading="lazy" alt="支付宝赞助二维码"></a><figcaption>支付宝</figcaption></figure><figure><a href="assets/donate/wechat.png"><img src="assets/donate/wechat.png" width="520" height="520" loading="lazy" alt="微信赞助二维码"></a><figcaption>微信</figcaption></figure></div></section>
+</main><footer class="shell"><span>投流工具盒 · Ad Delivery Tools</span><a href="https://github.com/yufsfsfs">作者</a><a href="https://github.com/yufsfsfs/ad-delivery-tools/blob/main/LICENSE.md">CC BY-NC-SA 4.0</a><a href="https://github.com/yufsfsfs/ad-delivery-tools/releases">历史版本</a><a href="#main">回到顶部 ↑</a></footer>
+<dialog class="lightbox" aria-labelledby="shot-title"><div class="lightbox-top"><h2 id="shot-title">历史实拍</h2><div><a id="original-shot" target="_blank" rel="noopener">原图</a> <button type="button" data-close-shot>关闭</button></div></div><img id="zoom-image" alt=""></dialog>
+</body></html>
