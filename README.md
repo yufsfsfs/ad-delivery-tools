@@ -1,3 +1,5 @@
+<p align="center"><strong>简体中文</strong> | <a href="README.en.md" lang="en">English</a></p>
+
 <p align="center">
   <img src="assets/readme-v128/adt.svg" width="76" alt="ADT"><br>
   <sub>Ad Delivery Tools</sub>
